@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Karthikeya Maddala // Terminal Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Cinematic effects -->
+    <div class="scanlines"></div>
+    <div class="vignette"></div>
+    
+    <nav class="toolbar">
+        <div class="logo">
+            <span class="prompt">guest@portfolio:</span><span class="path">~</span>$ <span class="blink">_</span>
+        </div>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#certifications">Certifications</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <main class="container">
+        <!-- Home Section -->
+        <section id="home" class="active-section mt-5">
+            <div style="display: flex; gap: 3rem; align-items: center; justify-content: space-between; flex-wrap: wrap;">
+                <div style="flex: 1; min-width: 320px;">
+                    <div class="section-header">
+                        <span><span class="prompt">guest@portfolio:</span><span class="path">~</span></span>
+                    </div>
+                    <div class="content terminal-panel">
+                        <p style="color: var(--neon-green); margin-bottom: 1rem;">$ whoami</p>
+                        <div class="typing-container" style="margin-top: 0; min-height: 120px;">
+                            <h1 class="hollow-text glitch title-text" style="font-size: 2.5rem;"><span id="typewriter-line1" data-text="HELLO, I AM"></span><span id="cursor-1" class="cursor-block"></span></h1>
+                            <h1 class="hollow-text glitch mt-1" style="font-size: 2.5rem;"><span id="typewriter-line2" data-text="KARTHIKEYA MADDALA"></span><span id="cursor-2" class="cursor-block" style="display:none;"></span></h1>
+                        </div>
+                        <p style="color: var(--neon-green); margin-top: 2rem;">$ cat status.txt</p>
+                        <p class="type-on-scroll mt-1" style="color: var(--neon-green);" data-text="> Machine Learning & Python Developer"></p>
+                        <p class="type-on-scroll" style="margin-left: 1rem; color: #aaa; font-size: 0.9rem;" data-text="- B.Tech CSE (AI & ML)"></p>
+                        
+                        <p style="color: var(--neon-green); margin-top: 2rem;">$ cat technical_arsenal.json</p>
+                        <p class="type-on-scroll mt-1" style="color: var(--neon-green);" data-text="> Machine Learning & Backend Ops"></p>
+                        <p class="type-on-scroll" style="margin-left: 1rem; color: #aaa; font-size: 0.9rem;" data-text="- Python, ML, Java & C++, Pandas & NumPy"></p>
+                        <p class="type-on-scroll mt-1" style="color: var(--neon-green);" data-text="> Web Infrastructure & Databases"></p>
+                        <p class="type-on-scroll" style="margin-left: 1rem; color: #aaa; font-size: 0.9rem;" data-text="- JavaScript & Node.js, HTML & CSS, MySQL & MongoDB, Git"></p>
+                        <p style="color: var(--neon-green); margin-top: 2rem;">$ ./execute_actions.sh</p>
+                        <div style="margin-top: 1rem; display: flex; gap: 1rem; flex-wrap: wrap;">
+                            <a href="#projects" class="btn">[VIEW PROJECTS]</a>
+                            <a href="#contact" class="btn">[CONTACT_ME]</a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="active-section mt-5 scroll-section">
+            <div class="section-header">
+                <span><span class="prompt">root@portfolio:</span><span class="path">~/about</span></span>
+            </div>
+            <div class="content terminal-panel">
+                <h2 class="hollow-text-sm">ABOUT ME</h2>
+                <div class="type-on-scroll-container">
+                    <p class="type-on-scroll" data-text="I am Karthikeya Maddala, a dedicated engineering student at Lovely Professional University specializing in Artificial Intelligence and Machine Learning. With a strong passion for solving real-world challenges through code, I have developed expertise across the stack—from scalable backend logic in Python to robust data structures in Java and C++."></p>
+                    <br>
+                    <p class="type-on-scroll" data-text="Driven by curiosity, I actively build applications that bridge the gap between complex ML algorithms and seamless user experiences. Whether it's training predictive models, designing intelligent chatbots, or engineering database architectures, my approach centers on efficiency, security, and impactful results."></p>
+                    
+                    <p style="color: var(--neon-green); margin-top: 1.5rem;">[EDUCATION]</p>
+                    <p class="type-on-scroll mt-1" data-text="> Lovely Professional University"></p>
+                    <p class="type-on-scroll" style="margin-left: 1rem; color: #aaa; font-size: 0.9rem;" data-text="- B.Tech Computer Science (AI & ML) | Phagwara, Punjab | CGPA: 6.53"></p>
+                    <p class="type-on-scroll mt-1" data-text="> Tirumala Junior College"></p>
+                    <p class="type-on-scroll" style="margin-left: 1rem; color: #aaa; font-size: 0.9rem;" data-text="- Intermediate (MPC) | Bhimavaram, AP | 93.3%"></p>
+                    <p class="type-on-scroll mt-1" data-text="> Sri Chaitanya Techno School"></p>
+                    <p class="type-on-scroll" style="margin-left: 1rem; color: #aaa; font-size: 0.9rem;" data-text="- Matriculation | Bhimavaram, AP | 98.6%"></p>
+                    <div style="margin-top: 2rem;">
+                        <a href="https://drive.google.com/uc?export=download&id=1M3mY_fAkKi6DyCBcf_DDb6RlDNre98g6" download class="btn mt-2 inline-block shadow-pulse">[DOWNLOAD RESUME PDF]</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Certifications Section -->
+        <section id="certifications" class="active-section mt-5 scroll-section">
+            <div class="section-header">
+                <span><span class="prompt">root@portfolio:</span><span class="path">~/certifications</span></span>
+            </div>
+            <div class="content terminal-panel">
+                <h2 class="hollow-text-sm">TRAINING & ACHIEVEMENTS</h2>
+                <div class="type-on-scroll-container">
+                    <p style="color: var(--neon-green); margin-top: 1rem;">[TRAINING & ACHIEVEMENTS]</p>
+                    <p class="type-on-scroll mt-1" data-text="> Mental Health Simulator | Java, Core-DSA (Cipher Schools)"></p>
+                    <p class="type-on-scroll" style="margin-left: 1rem; color: #aaa; font-size: 0.9rem;" data-text="- Developed a console-based 'Mental Health Simulator' in Java using Core DSA. Implemented mood tracking, negative-thought management, and positive affirmations using HashMaps, Stacks, and Queues for an interactive companion."></p>
+                    <a href="https://github.com/karthikmaddala18/Mental-Health-Stimulator" target="_blank" class="inline-link" style="display: inline-block; margin-left: 1rem; margin-top: 0.5rem; color: rgba(0, 255, 0, 0.75); border: 1px solid rgba(0, 255, 0, 0.3); padding: 0.2rem 0.5rem; font-size: 0.85rem;">[VIEW_GITHUB_REPOSITORY]</a>
+
+                    <p class="type-on-scroll mt-1" data-text="> ChatGPT-4 Prompt Engineering: ChatGPT, Generative AI & LLM (Infosys | Springboard)"></p>
+                    <a href="http://drive.google.com/file/d/1Q4KVTvtFzHPXPvclImuWWfmZkYLGiPr0/view" target="_blank" class="inline-link" style="display: inline-block; margin-left: 1rem; margin-top: 0.5rem; color: rgba(0, 255, 0, 0.75); border: 1px solid rgba(0, 255, 0, 0.3); padding: 0.2rem 0.5rem; font-size: 0.85rem;">[VIEW_CERTIFICATE]</a>
+                    
+                    <p class="type-on-scroll mt-1" data-text="> Artificial Intelligence with Python (Coincent)"></p>
+                    <a href="https://drive.google.com/file/d/1Kj6UQ1nLxYfpmox85h0h013jEaa0CmTx/view" target="_blank" class="inline-link" style="display: inline-block; margin-left: 1rem; margin-top: 0.5rem; color: rgba(0, 255, 0, 0.75); border: 1px solid rgba(0, 255, 0, 0.3); padding: 0.2rem 0.5rem; font-size: 0.85rem;">[VIEW_CERTIFICATE]</a>
+                    
+                    <p class="type-on-scroll mt-1" data-text="> Python Programming (CSE Pathshala)"></p>
+                    <a href="https://drive.google.com/file/d/16CgF9YS5FxlptqOkq5QhmW2QAEORzR70/view" target="_blank" class="inline-link" style="display: inline-block; margin-left: 1rem; margin-top: 0.5rem; color: rgba(0, 255, 0, 0.75); border: 1px solid rgba(0, 255, 0, 0.3); padding: 0.2rem 0.5rem; font-size: 0.85rem;">[VIEW_CERTIFICATE]</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="active-section mt-5 scroll-section">
+            <div class="section-header">
+                <span><span class="prompt">root@portfolio:</span><span class="path">~/projects</span></span>
+            </div>
+            <div class="content terminal-panel">
+                <h2 class="hollow-text-sm">FEATURED PROJECTS</h2>
+                <div class="type-on-scroll-container">
+                    <p class="type-on-scroll" data-text="A selection of my best work in scalable backends, user-friendly interfaces, and full-stack solutions."></p>
+                </div>
+            </div>
+            <div class="grid mt-2">
+                <div class="card">
+                    <h3 class="hollow-text-sm">SmartParking_ML.sys</h3>
+                    <p class="type-on-scroll" data-text="An ML-driven system that detects parking slot availability and predicts occupancy using real-time sensor data. Built with Python and Scikit-learn for high-accuracy detection,..."></p>
+                    <a href="https://github.com/karthikmaddala18/Smark-Parking-Management-System" target="_blank" class="inline-link mt-1 block" style="font-size: 0.9rem;">[VIEW_SOURCE_CODE ->]</a>
+                </div>
+                <div class="card">
+                    <h3 class="hollow-text-sm">AI_Diet_Assistant.ai</h3>
+                    <p class="type-on-scroll" data-text="An intelligent diet guidance system featuring an AI chatbot, BMI analyzer, and dynamic meal planner. Engineered with an optimized Python backend to deliver personalized health..."></p>
+                    <a href="https://github.com/karthikmaddala18/BLOGGING-PLATFORM-FOR-TRAVEL-ENTHUSIASTS" target="_blank" class="inline-link mt-1 block" style="font-size: 0.9rem;">[VIEW_SOURCE_CODE ->]</a>
+                </div>
+                <div class="card">
+                    <h3 class="hollow-text-sm">Memory_Simulator.py</h3>
+                    <p class="type-on-scroll" data-text="A Python-based simulator visualizing OS paging (FIFO, LRU) and segmentation techniques. Features Matplotlib-driven visualizations allowing users to test and compare the..."></p>
+                    <a href="https://github.com/karthikmaddala18/Memory-Management-Simulator-" target="_blank" class="inline-link mt-1 block" style="font-size: 0.9rem;">[VIEW_SOURCE_CODE ->]</a>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- Contact Section -->
+        <section id="contact" class="active-section mt-5 scroll-section">
+            <div class="section-header">
+                <span><span class="prompt">root@portfolio:</span><span class="path">~/contact</span></span>
+            </div>
+            <div class="terminal-panel mt-2 mb-2" style="border: 1px dashed var(--neon-green-dim);">
+                <p style="color: var(--neon-green);">> PINGING EXTERNAL ENDPOINTS...</p>
+                <div class="type-on-scroll-container mt-1">
+                    <p class="type-on-scroll" data-text="> [EMAIL]    karthikeyamaddala3@gmail.com"></p>
+                    <p class="type-on-scroll mt-1" data-text="> [GITHUB]   github.com/karthikmaddala18"></p>
+                    <p class="type-on-scroll mt-1" data-text="> [LINKEDIN] linkedin.com/in/karthikeya-maddala"></p>
+                </div>
+                <div style="margin-top: 1.5rem; display: flex; gap: 1.5rem; flex-wrap: wrap;">
+                    <a href="mailto:karthikeyamaddala3@gmail.com" class="inline-link" style="color: var(--neon-green); text-shadow: 0 0 5px var(--neon-green);">[SEND_DIRECT_EMAIL]</a>
+                    <a href="https://github.com/karthikmaddala18" target="_blank" class="inline-link" style="color: var(--neon-green); text-shadow: 0 0 5px var(--neon-green);">[VIEW_GITHUB]</a>
+                    <a href="https://www.linkedin.com/in/karthikeya-maddala/" target="_blank" class="inline-link" style="color: var(--neon-green); text-shadow: 0 0 5px var(--neon-green);">[CONNECT_LINKEDIN]</a>
+                </div>
+            </div>
+
+            <form action="https://formsubmit.co/karthikeyamaddala3@gmail.com" method="POST" target="_blank" class="terminal-panel mt-2">
+                <div class="input-group">
+                    <label>NAME:</label>
+                    <div class="input-wrapper">
+                        <input type="text" name="name" placeholder="enter_name_" required class="block-caret-input" spellcheck="false" autocomplete="off">
+                        <div class="input-mirror" aria-hidden="true"></div>
+                    </div>
+                </div>
+                <div class="input-group">
+                    <label>EMAIL:</label>
+                    <div class="input-wrapper">
+                        <input type="text" name="email" pattern="[a-z0-9._%+\-]+@[a-z0-9.\-]+\.[a-z]{2,}$" placeholder="enter_email_" required class="block-caret-input" spellcheck="false" autocomplete="off">
+                        <div class="input-mirror" aria-hidden="true"></div>
+                    </div>
+                </div>
+                <div class="input-group">
+                    <label>BODY:</label>
+                    <div class="input-wrapper">
+                        <textarea name="message" placeholder="start typing message...&#10;> " rows="5" required class="block-caret-input" spellcheck="false" autocomplete="off"></textarea>
+                        <div class="input-mirror textarea-mirror" aria-hidden="true"></div>
+                    </div>
+                </div>
+                <button type="submit" class="btn mt-2">SEND_TRANSMISSION</button>
+            </form>
+        </section>
+        
+        <footer class="mt-5 mb-2">
+            <p>CONNECTION CLOSED. &copy; 2026</p>
+        </footer>
+    </main>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/crypto-js/4.1.1/crypto-js.min.js"></script>
+    <script src="script.js"></script>
+    <script>
+        // Crypto Logic
+        document.addEventListener("DOMContentLoaded", function () {
+            const encryptBtn = document.getElementById("encrypt-btn");
+            const decryptBtn = document.getElementById("decrypt-btn");
+            const cryptoInput = document.getElementById("crypto-input");
+            const cryptoOutput = document.getElementById("crypto-output");
+            const algoSelect = document.getElementById("algo-select");
+            const rainbowTable = new Map();
+
+            async function prepopulateRainbowTable() {
+                const commonPasswords = ['admin', 'password', '123456', 'qwerty', 'root', 'jayadeep'];
+                for (let pwd of commonPasswords) {
+                    const sha512Hash = await encryptSHA512(pwd);
+                    const md5Hash = encryptMD5(pwd);
+                    rainbowTable.set(sha512Hash, pwd);
+                    rainbowTable.set(md5Hash, pwd);
+                }
+            }
+            prepopulateRainbowTable();
+
+            async function encryptSHA512(password) {
+                const encoder = new TextEncoder();
+                const data = encoder.encode(password);
+                const hashBuffer = await crypto.subtle.digest('SHA-512', data);
+                const hashArray = Array.from(new Uint8Array(hashBuffer));
+                return hashArray.map(b => b.toString(16).padStart(2, '0')).join('');
+            }
+
+            function encryptMD5(password) { return CryptoJS.MD5(password).toString(); }
+
+            function appendLog(html) {
+                const log = document.createElement("p");
+                log.innerHTML = html;
+                log.style.marginBottom = "5px";
+                cryptoOutput.appendChild(log);
+                cryptoOutput.scrollTop = cryptoOutput.scrollHeight;
+                return log;
+            }
+
+            async function handleEncrypt() {
+                const payload = cryptoInput.value;
+                if (!payload) return;
+                cryptoInput.value = "";
+                const algo = algoSelect.value;
+                appendLog(`<br><span style="color: var(--neon-green-dim)">> ./encrypt.sh --payload="********" --alg=${algo}</span>`);
+                const hashLog = appendLog(`<span>[~] Calculating ${algo} Hash...</span>`);
+                let hashHex = algo === "SHA-512" ? await encryptSHA512(payload) : encryptMD5(payload);
+                rainbowTable.set(hashHex, payload);
+                setTimeout(() => {
+                    hashLog.innerHTML = `<span style="color: var(--neon-green)">[✓] ENCRYPTED (${algo}):</span> <span style="word-break: break-all; color: var(--text-color);">${hashHex}</span>`;
+                    cryptoOutput.scrollTop = cryptoOutput.scrollHeight;
+                }, 400);
+            }
+
+            async function handleDecrypt() {
+                const targetHash = cryptoInput.value.trim().toLowerCase();
+                if (!targetHash) return;
+                cryptoInput.value = "";
+                const algo = algoSelect.value;
+                if (algo === 'MD5' && targetHash.length !== 32) return appendLog(`<br><span style="color: #ff3333">[!] Error: Invalid MD5 format. Length must be 32.</span>`);
+                if (algo === 'SHA-512' && targetHash.length !== 128) return appendLog(`<br><span style="color: #ff3333">[!] Error: Invalid SHA-512 format. Length must be 128.</span>`);
+                appendLog(`<br><span style="color: var(--neon-green-dim)">> ./crack_hash.sh --target="${targetHash.substring(0, 10)}..." --alg=${algo}</span>`);
+                const statusLog = appendLog(`<span>[~] Init brute-force dictionary attack against local rainbow tables...</span>`);
+                setTimeout(() => {
+                    if (rainbowTable.has(targetHash)) {
+                        statusLog.innerHTML = `<span style="color: var(--neon-green)">[✓] CRACK SUCCESSFUL! Found in wordlist.</span><br><span style="color: var(--neon-green)">[✓] DECRYPTED PAYLOAD:</span> <span style="font-weight: bold; color: #fff;">${rainbowTable.get(targetHash)}</span>`;
+                    } else {
+                        statusLog.innerHTML = `<span style="color: #ff3333">[!] CRACK FAILED: Hash not found in local wordlist.</span>`;
+                    }
+                    cryptoOutput.scrollTop = cryptoOutput.scrollHeight;
+                }, 1200);
+            }
+
+            encryptBtn.addEventListener("click", handleEncrypt);
+            decryptBtn.addEventListener("click", handleDecrypt);
+            cryptoInput.addEventListener("keydown", e => {
+                if (e.key === "Enter") e.shiftKey ? handleDecrypt() : handleEncrypt();
+            });
+        });
+    </script>
+</body>
+</html>

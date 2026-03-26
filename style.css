@@ -1,0 +1,426 @@
+@import url('https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;700&display=swap');
+
+:root {
+    --neon-green: #00ff00;
+    --neon-green-dim: rgba(0, 255, 0, 0.2);
+    --dark-bg: #050505;
+    --darker-bg: #000000;
+    --text-color: #00ff00;
+    --font-mono: 'Fira Code', 'Courier New', Courier, monospace;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: var(--font-mono);
+}
+
+body, html {
+    background-color: var(--dark-bg);
+    color: var(--text-color);
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+/* Cinematic Overlays */
+.scanlines {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    background: linear-gradient(
+        to bottom,
+        rgba(255, 255, 255, 0),
+        rgba(255, 255, 255, 0) 50%,
+        rgba(0, 0, 0, 0.3) 50%,
+        rgba(0, 0, 0, 0.3)
+    );
+    background-size: 100% 4px;
+    pointer-events: none;
+    z-index: 9998;
+    opacity: 0.6;
+}
+
+.vignette {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    background: radial-gradient(circle, transparent 40%, rgba(0, 5, 0, 0.95) 100%);
+    pointer-events: none;
+    z-index: 9999;
+}
+
+/* Typography styles matching the image */
+.hollow-text {
+    color: var(--neon-green);
+    text-shadow: 0 0 6px rgba(0, 255, 0, 0.5);
+    font-weight: 700;
+    font-size: 3.5rem;
+    letter-spacing: 1px;
+}
+
+.title-text {
+    font-size: 3rem;
+}
+
+.hollow-text-sm {
+    color: var(--neon-green);
+    text-shadow: 0 0 4px rgba(0, 255, 0, 0.5);
+    font-weight: 700;
+    font-size: 1.5rem;
+    letter-spacing: 1px;
+    margin-bottom: 1rem;
+}
+
+.solid-green {
+    color: var(--neon-green);
+    text-shadow: 0 0 5px rgba(0, 255, 0, 0.4);
+}
+
+/* Cursor Block matching the image */
+.cursor-block {
+    display: inline-block;
+    width: 25px;
+    height: 3.5rem;
+    background-color: var(--neon-green);
+    vertical-align: bottom;
+    box-shadow: 0 0 15px var(--neon-green);
+    animation: blink 1s step-end infinite;
+    margin-left: 8px;
+}
+
+.blink {
+    animation: blink 1s step-end infinite;
+}
+
+@keyframes blink {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0; }
+}
+
+.type-on-scroll {
+    min-height: 1.5rem; /* Prevent layout shift while typing */
+}
+
+.cursor-inline {
+    display: inline-block;
+    width: 0.6em;
+    height: 1.1em;
+    background-color: var(--neon-green);
+    vertical-align: text-bottom;
+    box-shadow: 0 0 8px var(--neon-green);
+    animation: blink 1s step-end infinite;
+    margin-left: 6px;
+    position: relative;
+    top: 1px;
+}
+
+/* Utilities */
+.block { display: inline-block; }
+.mt-1 { margin-top: 1rem; }
+.mt-2 { margin-top: 2rem; }
+.mt-3 { margin-top: 3rem; }
+.mt-5 { margin-top: 5rem; }
+.mb-2 { margin-bottom: 2rem; }
+
+/* Nav */
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.5rem 5%;
+    background: transparent;
+    border-bottom: 2px solid var(--neon-green);
+    box-shadow: 0 2px 10px rgba(0, 255, 0, 0.2);
+    position: relative;
+    z-index: 1000;
+}
+
+.logo .prompt { color: var(--neon-green); font-weight: bold; }
+.logo .path { color: var(--neon-green); }
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 2rem;
+}
+
+nav a {
+    color: var(--neon-green);
+    text-decoration: none;
+    font-size: 1.1rem;
+    transition: all 0.3s;
+    text-transform: capitalize;
+}
+
+nav a:hover, nav a.active {
+    color: var(--dark-bg);
+    background: var(--neon-green);
+    box-shadow: 0 0 10px var(--neon-green);
+}
+
+/* Container */
+.container {
+    padding: 2rem 5%;
+    max-width: 1200px;
+    margin: 0 auto;
+    position: relative;
+    z-index: 10;
+}
+
+/* Hero Section */
+.typing-container {
+    min-height: 120px;
+    margin-top: 10vh;
+}
+
+.subtitle {
+    font-size: 1.1rem;
+    color: rgba(0, 255, 0, 0.75);
+}
+
+/* Buttons */
+.btn {
+    display: inline-block;
+    padding: 0.5rem 1rem;
+    color: var(--neon-green);
+    background: var(--darker-bg);
+    text-decoration: none;
+    font-weight: bold;
+    border: 1px solid var(--neon-green);
+    cursor: pointer;
+    transition: all 0.3s;
+    text-transform: uppercase;
+}
+
+.btn:hover {
+    background: var(--neon-green);
+    color: var(--dark-bg);
+    box-shadow: 0 0 10px rgba(0, 255, 0, 0.6);
+}
+
+/* Terminal Panels */
+.section-header {
+    background-color: var(--neon-green);
+    color: var(--dark-bg);
+    padding: 0.4rem 1rem;
+    font-size: 1rem;
+    font-weight: bold;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 0;
+    border: 1px solid var(--neon-green);
+    border-bottom: none;
+    line-height: 1;
+}
+.section-header .prompt { color: var(--dark-bg); font-weight: bold; }
+.section-header .path { color: var(--dark-bg); font-weight: normal; }
+
+.section-header::after {
+    content: "_ \u25A1 \u00D7"; /* Terminal window icons */
+    font-weight: bold;
+    letter-spacing: 4px;
+    font-size: 0.9rem;
+}
+
+.terminal-panel {
+    border: 1px solid var(--neon-green);
+    padding: 2rem;
+    background: var(--darker-bg);
+    box-shadow: 0 0 15px rgba(0, 255, 0, 0.05);
+}
+
+.terminal-panel p {
+    line-height: 1.6;
+    margin-bottom: 0.5rem;
+}
+
+/* Grid */
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+}
+
+.card {
+    border: 1px solid var(--neon-green);
+    padding: 1.5rem;
+    background: var(--darker-bg);
+    transition: all 0.3s;
+    position: relative;
+}
+
+.card:hover {
+    box-shadow: 0 0 12px rgba(0, 255, 0, 0.3);
+    transform: translateY(-2px);
+}
+
+.card p {
+    margin-bottom: 1.5rem;
+    line-height: 1.5;
+}
+
+.inline-link {
+    color: var(--neon-green);
+    text-decoration: none;
+    font-size: 0.9rem;
+}
+.inline-link:hover {
+    text-shadow: 0 0 8px var(--neon-green);
+}
+
+/* Forms */
+form .input-group {
+    margin-bottom: 1.5rem;
+}
+
+form label {
+    display: block;
+    margin-bottom: 0.5rem;
+    color: var(--neon-green-dim);
+}
+
+.input-wrapper {
+    position: relative;
+    width: 100%;
+}
+
+.block-caret-input {
+    width: 100%;
+    background: rgba(0, 15, 0, 0.3);
+    border: none;
+    border-bottom: 1px solid var(--neon-green-dim);
+    color: var(--neon-green);
+    padding: 0.8rem 0.5rem;
+    font-family: var(--font-mono);
+    font-size: 1.1rem;
+    caret-color: transparent; /* Hide native caret */
+    transition: all 0.3s;
+    position: relative;
+    z-index: 2;
+}
+
+/* Ensure text flows exactly the same */
+input[type="text"].block-caret-input, input[type="email"].block-caret-input {
+    white-space: pre;
+    overflow: hidden;
+}
+
+.block-caret-input:focus {
+    outline: none;
+    border-color: var(--neon-green);
+    background: rgba(0, 25, 0, 0.6);
+    box-shadow: 0 2px 10px rgba(57, 255, 20, 0.2);
+    text-shadow: 0 0 8px rgba(57, 255, 20, 0.8);
+}
+.block-caret-input::placeholder { 
+    color: #335533; 
+    text-shadow: none; 
+    font-weight: normal; 
+}
+
+/* Fix browser autofill styling overriding terminal theme */
+input.block-caret-input:-webkit-autofill,
+input.block-caret-input:-webkit-autofill:hover, 
+input.block-caret-input:-webkit-autofill:focus, 
+input.block-caret-input:-webkit-autofill:active {
+    -webkit-box-shadow: 0 0 0 1000px #000500 inset !important;
+    -webkit-text-fill-color: #00ff00 !important;
+    transition: background-color 5000s ease-in-out 0s !important;
+    caret-color: transparent !important;
+}
+
+/* The mirror div perfectly aligns underlying fake block cursor */
+.input-mirror {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    padding: 0.8rem 0.5rem;
+    font-family: var(--font-mono);
+    font-size: 1.1rem;
+    color: transparent;
+    pointer-events: none;
+    white-space: pre;
+    overflow: hidden;
+    z-index: 1;
+}
+
+.textarea-mirror {
+    white-space: pre-wrap;
+    word-wrap: break-word;
+}
+
+/* Style the inline caret span added by JS */
+.input-mirror .actual-caret {
+    color: transparent;
+    background-color: transparent;
+}
+
+.block-caret-input:focus + .input-mirror .actual-caret {
+    background-color: var(--neon-green);
+    color: var(--dark-bg);
+    animation: blink 1s step-end infinite;
+    box-shadow: 0 0 10px var(--neon-green);
+}
+
+/* Style selection and scrollbars for cinematic feel */
+::selection {
+    background: var(--neon-green);
+    color: var(--dark-bg);
+    text-shadow: none;
+}
+
+::-webkit-scrollbar {
+    width: 12px;
+    height: 12px;
+}
+
+::-webkit-scrollbar-track {
+    background: rgba(0, 15, 0, 0.3);
+    border-left: 1px solid var(--neon-green-dim);
+}
+
+::-webkit-scrollbar-thumb {
+    background: var(--neon-green-dim);
+    border: 1px solid var(--neon-green);
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: var(--neon-green);
+}
+
+/* Browser Autofill Fixes to preserve Terminal Theme */
+input:-webkit-autofill,
+input:-webkit-autofill:hover, 
+input:-webkit-autofill:focus, 
+input:-webkit-autofill:active,
+textarea:-webkit-autofill,
+textarea:-webkit-autofill:hover,
+textarea:-webkit-autofill:focus,
+textarea:-webkit-autofill:active {
+    -webkit-box-shadow: 0 0 0 50px var(--darker-bg) inset !important;
+    -webkit-text-fill-color: var(--neon-green) !important;
+    background-color: transparent !important;
+    transition: background-color 5000s ease-in-out 0s;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    border-top: 1px solid var(--neon-green-dim);
+    padding-top: 1rem;
+    color: var(--neon-green-dim);
+}
+
+@media (max-width: 768px) {
+    .hollow-text { font-size: 2.5rem; -webkit-text-stroke: 1px var(--neon-green); }
+    nav ul { display: none; }
+}
